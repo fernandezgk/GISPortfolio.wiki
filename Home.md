@@ -26,7 +26,7 @@ I was also able to analyze Campbell County, Virginia to determine the best locat
 </p>
 
 
-In another lab, I was able to analyze the Haw Watershed located in North Carolina, and it's susceptibility to Flash Flooding particularly during Hurricane Matthew in 2016. I collected the Populated Areas, Urban Areas, and Roadways data for each county in the Haw Watershed from the Geospatial Data Gateway website. In the map below you are able to see the areas and their susceptibility to flooding, and you can access the full report [here](https://github.com/fernandezgk/GISPortfolio/tree/main/HawWatershed_FlashFloodingAreas). 
+In another lab, I was able to analyze the Haw Watershed located in North Carolina, and it's susceptibility to Flash Flooding particularly during Hurricane Matthew in 2016. I collected the Populated Areas, Urban Areas, and Roadways data for each county in the Haw Watershed from the Geospatial Data Gateway website. In the map below you are able to see the areas and their susceptibility to flooding, and you can access the deliverables [here](https://github.com/fernandezgk/GISPortfolio/tree/main/HawWatershed_FlashFloodingAreas) and the full report [here](https://github.com/fernandezgk/GISPortfolio/wiki/Haw-Watershed-Flash-Flooding-Areas). 
 
 <p align = "center">
 <img width = "500" height = "350" src ="https://github.com/fernandezgk/GISPortfolio/blob/main/HawWatershed_FlashFloodingAreas/FloodRisk.png">
