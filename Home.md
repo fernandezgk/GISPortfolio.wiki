@@ -7,7 +7,12 @@ My name is Grace Fernandez, and I am a Senior at Virginia Polytechnic Institute 
 
 In my free time I enjoy exploring Blacksburg, running, cooking & crafting, and learning more about GIS by completing online training seminars offered by Esri. A folder of my completed training certificates can be accessed [here](https://github.com/fernandezgk/GISPortfolio/tree/main/Esri_Training).
 
-This past semester, I took a course called Analysis in GIS where I strengthened my understanding of the theory and application of GIS. The class provided emphasis on analytical operations, database design, cartographic modeling, and raster GIS. I learned more about spatial data handling and analysis to facilitate decision-making through the communication of geographically referenced data. 
+During my last semester at Virginia Tech, I took a Cartography class where I learned about the proper way to create a map. I created a dozen maps ranging from Hurricane paths to dot maps of farms. For my final project, I was able to choose any county in the United States and create either a reference or thematic map of any topic. I chose to create a map of the Breweries and Wineries in Loudoun County, Virginia as shown below. Please feel free to take a look at my complete project description here.
+<p align = "center">
+<img width = "500" height = "400" src ="https://github.com/fernandezgk/GISPortfolio/blob/main/miscellaneous/LoCoBrewery%26Winery.jpg">
+</p>
+
+This past fall, I took a course called Analysis in GIS where I strengthened my understanding of the theory and application of GIS. The class provided emphasis on analytical operations, database design, cartographic modeling, and raster GIS. I learned more about spatial data handling and analysis to facilitate decision-making through the communication of geographically referenced data. 
 
 A project for Analysis in GIS required us to source data from the Internet to demonstrate our understanding and skills with Pandas and Geopandas in JupyterNotebooks. Some of the skills we had to demonstrate were: calculating a field; taking a CSV that includes latitude and longitude, and turning it into a GeoDataFrame; joining data with Geopandas; applying a buffer in Geopandas; and projecting data from one CRS to another. You can access that notebook [here](https://github.com/fernandezgk/GISPortfolio/blob/main/AnalysisGIS_Notebooks/FernandezNotebook5.ipynb). 
 
