@@ -9,7 +9,7 @@ In my free time I enjoy exploring the Northern Virginia Area, running, cooking &
 
 During my last semester at Virginia Tech, I took a Cartography class where I learned about the proper way to create a map. I created a dozen maps ranging from Hurricane paths to dot maps of farms. For my final project, I was able to choose any county in the United States and create either a reference or thematic map of any topic. I chose to create a map of the Breweries and Wineries in Loudoun County, Virginia as shown below. Please feel free to take a look at my complete project description [here](https://github.com/fernandezgk/GISPortfolio/wiki/Loudoun-County-Breweries-and-Wineries).
 <p align = "center">
-<img width = "500" height = "400" src ="https://github.com/fernandezgk/GISPortfolio/blob/main/miscellaneous/LocoBreweries%26Wineries.jpg">
+<img width = "500" height = "400" src ="https://github.com/fernandezgk/GISPortfolio/blob/main/miscellaneous/LocoBrews_Final.jpg">
 </p>
 
 During my senior year at Virginia Tech, I took a course called Analysis in GIS where I strengthened my understanding of the theory and application of GIS. The class provided emphasis on analytical operations, database design, cartographic modeling, and raster GIS. I learned more about spatial data handling and analysis to facilitate decision-making through the communication of geographically referenced data. 
