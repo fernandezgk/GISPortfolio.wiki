@@ -1,6 +1,6 @@
 # GIS Portfolio
 ## About Me
-<img align = "left" img width = "250" height = "325" src ="https://github.com/fernandezgk/GISPortfolio/blob/main/miscellaneous/LinkedInPic.JPG">
+<img align = "left" img width = "250" height = "325" src ="https://github.com/fernandezgk/GISPortfolio/blob/main/miscellaneous/FernandezHeadShot.jpg">
 </img>
 
 My name is Grace Fernandez, and I am currently a Technical Analyst at Esri. I recently graduated _Magna Cum Laude_ from Virginia Polytechnic Institute and State University (Virginia Tech) with a degree in Political Science - National Security and a minor in Geographic Information Sciences (GIS). I live in the Northern Virginia & Washington D.C. area. Please feel free to view my resume [here](https://github.com/fernandezgk/GISPortfolio/blob/main/miscellaneous/Fernandez_ResumeLI.pdf), and my LinkedIn [here](https://www.linkedin.com/in/grace-fernandez-956968184).
